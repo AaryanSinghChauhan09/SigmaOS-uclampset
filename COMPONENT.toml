@@ -1,0 +1,15 @@
+[component]
+name = "sigmaos-uclampset"
+kind = "cli_tool"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+description = "uclampset — show or change CPU utilization clamping attributes (util-linux port)"
+
+[contract]
+provides = ["uclampset", "utilization-clamping"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "cargo test: 8 lib + 17 CLI tests green; 105-invocation differential vs util-linux 2.41.3 byte-identical"
+next_milestone = "publish to GitHub; registry + wiki sync"
