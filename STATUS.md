@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-uclampset
+# STATUS — SigmaOS-SigmaOS-uclampset
 
 - **Status**: Implemented (Beta)
 - **Upstream**: util-linux 2.41.3 `schedutils/uclampset.c` port

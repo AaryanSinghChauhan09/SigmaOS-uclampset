@@ -1,4 +1,4 @@
-# AGENTS.md — uclampset
+# AGENTS.md — SigmaOS-uclampset
 
 ## Build & Test
 
