@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-uclampset
+# SigmaOS-uclampset
 
 Show or change the utilization clamping attributes of a task or the
 system — a faithful Rust port of util-linux 2.41.3 `uclampset(1)`.
