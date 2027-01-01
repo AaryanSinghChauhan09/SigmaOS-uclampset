@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: uclampset — show or change CPU utilization clamping attributes (util-linux port)
- SigmaOS component: uclampset — show or change CPU utilization clamping attributes (util-linux port)
+ SigmaOS component: SigmaOS component: uclampset — show or change CPU utilization clamping attributes (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
