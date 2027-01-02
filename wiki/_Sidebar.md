@@ -1,6 +1,7 @@
 ## SigmaOS-uclampset
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-uclampset — Development Plan
 - [uclampset_Wiki](uclampset_Wiki.md) — SigmaOS-uclampset Component Wiki
 
 ## Fleet
